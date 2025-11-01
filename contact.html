@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Get in Touch — Hubungi Saya</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-grid">
+      <a class="brand" href="index.html">
+        <img src="images/logo.jpg" alt="Logo peribadi" class="logo" />
+        <span class="brand-name">Nurun Wardina</span>
+      </a>
+      <nav class="main-nav">
+  <a href="index.html" class="active">Utama</a>
+  <a href="about.html">Tentang Saya</a>
+  <a href="resume.html">Resume</a>
+  <a href="portfolio.html">Portfolio</a>
+  <a href="skills.html">Kemahiran</a>
+  <a href="contact.html">Hubungi Saya</a>
+</nav>
+    </div>
+  </header>
+
+  <section class="contact-form">
+   <h2>Hubungi Saya</h2>
+      <p>
+        Sila isi borang di bawah untuk sebarang pertanyaan, maklum balas, atau peluang kerjasama.  
+        Maklumat anda akan dipaparkan di bawah selepas menekan butang <em>Hantar</em>.
+      </p>
+
+      <form id="contactForm">
+        <label for="name">Nama Penuh <span class="required">*</span></label>
+        <input type="text" id="name" name="name" placeholder="Masukkan nama anda" required>
+
+        <label for="email">Email <span class="required">*</span></label>
+        <input type="email" id="email" name="email" placeholder="contoh@gmail.com" required>
+
+        <label for="phone">Telefon</label>
+        <input type="tel" id="phone" name="phone" placeholder="012-345 6789">
+
+        <label for="message">Mesej <span class="required">*</span></label>
+        <textarea id="message" name="message" rows="5" placeholder="Tinggalkan mesej anda..." required></textarea>
+
+        <div class="form-actions">
+          <button type="reset" class="btn ghost">Reset</button>
+          <button type="submit" class="btn primary">Hantar</button>
+        </div>
+      </form>
+
+  <section id="result" class="result-area" aria-live="polite">
+      <!-- Data yang dihantar akan dipaparkan di sini -->
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year6"></span> Nurun Wardina. Semua hak cipta terpelihara.</p>
+      <a href="index.html">Kembali</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>document.getElementById('year6').textContent = new Date().getFullYear();</script>
+</body>
+</html>
+
